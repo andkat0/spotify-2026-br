@@ -1,0 +1,6 @@
+[
+  { "name": "Audiófilos", "Spotify": 2.68, "YouTube Music": 2.76, "Deezer": 2.46, "Amazon Music": 1.91 },
+  { "name": "Indie Rock", "Spotify": 2.66, "YouTube Music": 2.36, "Deezer": 2.39, "Amazon Music": 2.24 },
+  { "name": "Música Eletrônica", "Spotify": 2.18, "YouTube Music": 1.94, "Deezer": 1.50, "Amazon Music": 1.71 },
+  { "name": "High Tech", "Spotify": 2.14, "YouTube Music": 1.62, "Deezer": 1.94, "Amazon Music": 1.60 }
+]

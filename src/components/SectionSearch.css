@@ -1,0 +1,74 @@
+.search-content {
+  display: grid;
+  grid-template-columns: 1.8fr 1.2fr;
+  gap: 30px;
+  align-items: start;
+}
+
+.chart-container {
+  padding: 20px;
+  position: sticky;
+  top: 120px;
+}
+
+.insights-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.insight-card {
+  padding: 25px;
+  border-left: 4px solid var(--accent-green);
+}
+
+.insight-card.vale {
+  border-left: 4px solid #ff4444;
+}
+
+.insight-date {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.insight-badge {
+  font-size: 0.75rem;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.badge-pico {
+  background: rgba(29, 185, 84, 0.15);
+  color: var(--accent-green);
+}
+
+.badge-vale {
+  background: rgba(255, 68, 68, 0.15);
+  color: #ff4444;
+}
+
+.insight-card h4 {
+  margin-bottom: 10px;
+  font-size: 1.15rem;
+  color: #fff;
+}
+
+.insight-card p {
+  color: var(--text-secondary);
+  line-height: 1.6;
+  font-size: 0.95rem;
+}
+
+@media (max-width: 1024px) {
+  .search-content {
+    grid-template-columns: 1fr;
+  }
+  .chart-container {
+    position: static;
+  }
+}

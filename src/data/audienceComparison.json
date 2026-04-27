@@ -1,0 +1,146 @@
+[
+  {
+    "category": "Sexo",
+    "item": "Homens",
+    "spotify": { "parcela": 0.54 },
+    "amazon": { "parcela": 0.48 },
+    "deezer": { "parcela": 0.60 },
+    "youtube": { "parcela": 0.55 },
+    "mercado": { "parcela": 0.52 }
+  },
+  {
+    "category": "Sexo",
+    "item": "Mulheres",
+    "spotify": { "parcela": 0.46 },
+    "amazon": { "parcela": 0.52 },
+    "deezer": { "parcela": 0.40 },
+    "youtube": { "parcela": 0.45 },
+    "mercado": { "parcela": 0.48 }
+  },
+  {
+    "category": "Idade",
+    "item": "18-24",
+    "spotify": { "parcela": 0.23 },
+    "amazon": { "parcela": 0.20 },
+    "deezer": { "parcela": 0.17 },
+    "youtube": { "parcela": 0.20 },
+    "mercado": { "parcela": 0.18 }
+  },
+  {
+    "category": "Idade",
+    "item": "25-34",
+    "spotify": { "parcela": 0.31 },
+    "amazon": { "parcela": 0.37 },
+    "deezer": { "parcela": 0.35 },
+    "youtube": { "parcela": 0.29 },
+    "mercado": { "parcela": 0.28 }
+  },
+  {
+    "category": "Idade",
+    "item": "35-44",
+    "spotify": { "parcela": 0.25 },
+    "amazon": { "parcela": 0.24 },
+    "deezer": { "parcela": 0.26 },
+    "youtube": { "parcela": 0.22 },
+    "mercado": { "parcela": 0.24 }
+  },
+  {
+    "category": "Idade",
+    "item": "45-54",
+    "spotify": { "parcela": 0.13 },
+    "amazon": { "parcela": 0.12 },
+    "deezer": { "parcela": 0.13 },
+    "youtube": { "parcela": 0.13 },
+    "mercado": { "parcela": 0.14 }
+  },
+  {
+    "category": "Idade",
+    "item": "55-64",
+    "spotify": { "parcela": 0.06 },
+    "amazon": { "parcela": 0.05 },
+    "deezer": { "parcela": 0.06 },
+    "youtube": { "parcela": 0.08 },
+    "mercado": { "parcela": 0.09 }
+  },
+  {
+    "category": "Idade",
+    "item": "65+",
+    "spotify": { "parcela": 0.02 },
+    "amazon": { "parcela": 0.02 },
+    "deezer": { "parcela": 0.03 },
+    "youtube": { "parcela": 0.08 },
+    "mercado": { "parcela": 0.07 }
+  },
+  {
+    "category": "Status parental",
+    "item": "Sem filhos",
+    "spotify": { "parcela": 0.74 },
+    "amazon": { "parcela": 0.65 },
+    "deezer": { "parcela": 0.73 },
+    "youtube": { "parcela": 0.72 },
+    "mercado": { "parcela": 0.64 }
+  },
+  {
+    "category": "Status parental",
+    "item": "Com filhos",
+    "spotify": { "parcela": 0.26 },
+    "amazon": { "parcela": 0.35 },
+    "deezer": { "parcela": 0.27 },
+    "youtube": { "parcela": 0.28 },
+    "mercado": { "parcela": 0.36 }
+  },
+  {
+    "category": "Área geográfica",
+    "item": "São Paulo",
+    "spotify": { "parcela": 0.25 },
+    "amazon": { "parcela": 0.22 },
+    "deezer": { "parcela": 0.27 },
+    "youtube": { "parcela": 0.24 },
+    "mercado": { "parcela": 0.20 }
+  },
+  {
+    "category": "Área geográfica",
+    "item": "Rio de Janeiro",
+    "spotify": { "parcela": 0.08 },
+    "amazon": { "parcela": 0.07 },
+    "deezer": { "parcela": 0.09 },
+    "youtube": { "parcela": 0.08 },
+    "mercado": { "parcela": 0.07 }
+  },
+  {
+    "category": "Área geográfica",
+    "item": "Minas Gerais",
+    "spotify": { "parcela": 0.08 },
+    "amazon": { "parcela": 0.09 },
+    "deezer": { "parcela": 0.09 },
+    "youtube": { "parcela": 0.09 },
+    "mercado": { "parcela": 0.07 }
+  },
+  {
+    "category": "Área geográfica",
+    "item": "Rio Grande do Sul",
+    "spotify": { "parcela": 0.05 },
+    "amazon": { "parcela": 0.07 },
+    "deezer": { "parcela": 0.04 },
+    "youtube": { "parcela": 0.05 },
+    "mercado": { "parcela": 0.04 }
+  },
+  {
+    "category": "Área geográfica",
+    "item": "Paraná",
+    "spotify": { "parcela": 0.05 },
+    "amazon": { "parcela": 0.07 },
+    "deezer": { "parcela": 0.06 },
+    "youtube": { "parcela": 0.05 },
+    "mercado": { "parcela": 0.04 }
+  },
+  {
+    "category": "Área geográfica",
+    "item": "Santa Catarina",
+    "spotify": { "parcela": 0.04 },
+    "amazon": { "parcela": 0.05 },
+    "deezer": { "parcela": 0.04 },
+    "youtube": { "parcela": 0.04 },
+    "mercado": { "parcela": 0.04 }
+  }
+]

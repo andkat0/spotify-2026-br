@@ -1,0 +1,166 @@
+.global-container {
+  padding: 50px;
+  border-radius: 24px;
+  background: radial-gradient(circle at center, rgba(30, 30, 30, 0.4) 0%, rgba(10, 10, 10, 0.8) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.global-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.col-title {
+  color: #fff;
+  font-size: 1.1rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 40px;
+  opacity: 0.8;
+  font-weight: 600;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+  padding-bottom: 15px;
+}
+
+/* Coluna 1: Alcance */
+.impact-stat {
+  margin-bottom: 35px;
+}
+
+.stat-value {
+  font-size: 3.8rem;
+  font-weight: 900;
+  line-height: 1;
+  color: #fff;
+  letter-spacing: -2px;
+  margin-bottom: 5px;
+}
+
+.stat-label {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.stat-desc {
+  font-size: 0.95rem;
+  color: #a0a0a0;
+  line-height: 1.5;
+}
+
+.market-presence {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  margin-top: 50px;
+  background: rgba(255,255,255,0.03);
+  padding: 20px;
+  border-radius: 16px;
+  border: 1px solid rgba(255,255,255,0.05);
+}
+
+.globe-icon {
+  color: #2A75D3;
+  flex-shrink: 0;
+}
+
+.market-presence h4 {
+  color: #fff;
+  font-size: 1rem;
+  margin-bottom: 5px;
+}
+
+.market-presence p {
+  color: #a0a0a0;
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
+/* Coluna 2: Gráfico Recharts */
+.chart-col {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.chart-footer-label {
+  margin-top: -10px;
+  font-size: 0.8rem;
+  color: rgba(255,255,255,0.4);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Coluna 3: Ecossistema */
+.ecosystem-col {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.ecosystem-card {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 25px;
+  border-radius: 16px;
+  border-left: 4px solid var(--accent-green);
+  transition: all 0.3s ease;
+}
+
+.ecosystem-card:nth-child(even) {
+  border-left-color: #2A75D3;
+}
+
+.ecosystem-card:hover {
+  transform: translateX(-5px);
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.eco-icon {
+  color: #fff;
+  flex-shrink: 0;
+}
+
+.eco-content h4 {
+  color: #fff;
+  font-size: 1.05rem;
+  margin-bottom: 5px;
+}
+
+.eco-content p {
+  color: #a0a0a0;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+/* Responsividade Média */
+@media (max-width: 1200px) {
+  .global-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+  }
+  .chart-col {
+    grid-column: 1 / -1;
+    order: -1; /* Joga o gráfico para cima */
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    padding-bottom: 40px;
+  }
+}
+
+/* Responsividade Mobile */
+@media (max-width: 768px) {
+  .global-grid {
+    grid-template-columns: 1fr;
+  }
+  .global-container {
+    padding: 30px 20px;
+  }
+}
